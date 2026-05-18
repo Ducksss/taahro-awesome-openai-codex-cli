@@ -285,6 +285,8 @@ eval "$(codex completion zsh)"
 
 Highlights of bleeding-edge PRs in the upstream repo can be found in [PR-TRACKING.md](PR-TRACKING.md).
 
+- [codex-profiles](https://github.com/Ducksss/codex-profiles) - Run Codex CLI and Codex Desktop with separate `CODEX_HOME` profiles for account, config, session, connector, and log isolation.
+
 **TODO**: Push workflow we use via `mcp.json` file with `npx` (stdio mode) for tracking interesting PRs once integrated into the CLI. See [PR-TRACKING.md](PR-TRACKING.md) for details.
 
 **TODO: Future Coverage**
